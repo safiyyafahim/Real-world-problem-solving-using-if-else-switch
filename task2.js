@@ -1,0 +1,26 @@
+// 2. Water Supply Billing System
+
+console.log("2. Water Supply Billing System");
+
+let units = 25;
+let bill = 0;
+
+if (units <= 0) {
+    console.log("Invalid water usage");
+} 
+else if (units <= 10) {
+    bill = units * 20;
+} 
+else if (units <= 20) {
+    bill = (10 * 20) + ((units - 10) * 30);
+} 
+else if (units <= 40) {
+    bill = (10 * 20) + (10 * 30) + ((units - 20) * 40);
+} 
+else {
+    bill = (10 * 20) + (10 * 30) + (20 * 40) + ((units - 40) * 50);
+}
+
+if (units > 0) {
+    console.log("Total Water Bill: Rs.", bill);
+}
